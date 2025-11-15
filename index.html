@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Group 241 Technologies – AI Assistant for Mechanics</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Group 241 Technologies builds AI-powered tools for mechanics and repair shops, including Group 241 Mechanic Helper Lite and Complete.">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #0f172a;
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+    header {
+      padding: 32px 16px;
+      text-align: center;
+      background: #020617;
+      border-bottom: 1px solid #1f2937;
+    }
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    header p {
+      margin: 0;
+      font-size: 0.95rem;
+      color: #9ca3af;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 16px 40px;
+    }
+    section {
+      margin-bottom: 32px;
+      padding: 16px 20px;
+      border-radius: 12px;
+      background: #020617;
+      border: 1px solid #111827;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 1.3rem;
+      color: #f9fafb;
+    }
+    h3 {
+      margin-top: 16px;
+      margin-bottom: 8px;
+      font-size: 1.05rem;
+      color: #e5e7eb;
+    }
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .plan-card {
+      background: #020617;
+      border-radius: 12px;
+      border: 1px solid #1f2937;
+      padding: 16px 16px 18px;
+    }
+    .plan-title {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .price {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin: 4px 0;
+    }
+    .sub {
+      font-size: 0.85rem;
+      color: #9ca3af;
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.8rem;
+      color: #6b7280;
+      border-top: 1px solid #111827;
+      background: #020617;
+    }
+    a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      background: #0f766e;
+      color: #ecfeff;
+      margin-bottom: 6px;
+    }
+    .highlight {
+      color: #a5b4fc;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Group 241 Technologies</h1>
+    <p>AI-powered diagnostic and maintenance tools for mechanics and repair shops.</p>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Group 241</h2>
+      <p>
+        Group 241 Technologies is focused on building practical, reliable AI tools for mechanics,
+        riders, and repair shops. Our flagship product, <span class="highlight">Group 241 Mechanic Helper</span>,
+        combines structured maintenance procedures with guided diagnostics to help users work faster and reduce errors,
+        while keeping the human mechanic in full control.
+      </p>
+      <p>
+        We do not replace the shop manual. Instead, we help you interpret it, structure it, and apply it more confidently.
+      </p>
+    </section>
+
+    <section id="product">
+      <h2>Group 241 Mechanic Helper</h2>
+      <p>
+        Group 241 Mechanic Helper is delivered as two editions: <span class="highlight">Lite</span> and
+        <span class="highlight">Complete</span>. Both editions use the same core principles:
+      </p>
+      <ul>
+        <li>Structured procedures for maintenance tasks (Standard Maintenance Structure).</li>
+        <li>Explicit safety disclaimer and locked startup until the user accepts responsibility.</li>
+        <li>Clear warnings when data is missing or appears inconsistent.</li>
+        <li>Different communication styles for Novice, Journeyman, and Senior mechanics.</li>
+      </ul>
+      <p>
+        The Lite edition focuses on maintenance and learning. The Complete edition adds full electrical diagnostics and
+        advanced guided troubleshooting for professional environments.
+      </p>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p>
+        Pricing is designed so that mechanics and shops feel they get more value than they pay for. The tool aims to
+        save time, avoid mistakes, and make day-to-day work more predictable.
+      </p>
+
+      <div class="plans">
+        <div class="plan-card">
+          <div class="badge">Lite Edition</div>
+          <div class="plan-title">Group 241 Mechanic Helper Lite</div>
+          <div class="price">$12 / month</div>
+          <div class="sub">$129 / year (save ~10%)</div>
+          <ul>
+            <li>Structured maintenance procedures (TASK engine).</li>
+            <li>Tools, parts, fluids, and torque references where available.</li>
+            <li>Cross-check warnings for missing or conflicting data.</li>
+            <li>Simplified guided diagnostics (Lite GDM).</li>
+            <li>Adaptive communication by skill level.</li>
+          </ul>
+        </div>
+
+        <div class="plan-card">
+          <div class="badge">Complete Edition</div>
+          <div class="plan-title">Group 241 Mechanic Helper Complete</div>
+          <div class="price">$29 / month</div>
+          <div class="sub">$299 / year (save ~15%)</div>
+          <ul>
+            <li>Everything in Lite.</li>
+            <li>Advanced ELECTRIC diagnostics (sensors, wiring, connectors).</li>
+            <li>Multi-step Guided Diagnostic Mode (GDM Pro).</li>
+            <li>Discrepancy warnings for inconsistent technical data.</li>
+            <li>Designed for professional shops and full-time mechanics.</li>
+          </ul>
+        </div>
+
+        <div class="plan-card">
+          <div class="badge">Lifetime Licenses</div>
+          <div class="plan-title">Lifetime Access</div>
+          <div class="price">Lite: $149 (one-time)</div>
+          <div class="sub">Complete: $399 (one-time)</div>
+          <ul>
+            <li>Permanent access to the chosen edition.</li>
+            <li>No recurring subscription fees.</li>
+          </ul>
+        </div>
+      </div>
+
+      <p style="margin-top:16px;font-size:0.9rem;color:#9ca3af;">
+        Pricing may be adjusted in the future as the product evolves. Existing customers will be treated fairly and transparently.
+      </p>
+    </section>
+
+    <section id="responsibility">
+      <h2>Safety, Responsibility, and Limitations</h2>
+      <p>
+        Group 241 Mechanic Helper is built around the idea that the human mechanic is responsible for the final decision.
+        The application can highlight procedures, typical values, and checks, but it operates on information that may be
+        incomplete, outdated, or different from your specific vehicle or manual.
+      </p>
+      <p>
+        Before acting on any recommendation, you must always:
+      </p>
+      <ul>
+        <li>Verify against the official shop or service manual.</li>
+        <li>Use appropriate tools and safety procedures.</li>
+        <li>Apply professional judgment and experience.</li>
+      </ul>
+      <p>
+        Group 241 Technologies cannot be held responsible for accidents, damage, or losses that result from the use of
+        the application. The mechanic remains fully responsible for verifying information and ensuring correct execution.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        For questions about Group 241 Mechanic Helper, licensing, or shop deployments, you can contact:
+      </p>
+      <p>
+        <strong>Group 241 Technologies</strong><br>
+        Email: <a href="mailto:info@group241.tech">info@group241.tech</a>
+      </p>
+      <p style="font-size:0.9rem;color:#9ca3af;">
+        This website is provided to help payment providers and customers understand who we are, what we do, and what is being sold
+        when “Group 241” or “Group 241 Technologies” appears on a billing statement.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    &copy; <span id="year"></span> Group 241 Technologies. All rights reserved.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
